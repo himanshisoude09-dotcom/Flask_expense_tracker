@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Added - Expense Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav>
+    <a href="{{ url_for('home') }}">Add</a>
+    <a href="{{ url_for('show_expenses') }}">Expenses</a>
+    <a href="{{ url_for('about') }}">About</a>
+  </nav>
+  <h1>Expense Added</h1>
+  <p><strong>{{ expense.name }}</strong> ({{ expense.category }}): Rs. {{ "%.2f"|format(expense.amount) }}</p>
+  <p>Total spent: <strong>Rs. {{ "%.2f"|format(total) }}</strong> across {{ count }} expense(s).</p>
+  <p><a href="{{ url_for('home') }}">Add another</a></p>
+</body>
+</html>

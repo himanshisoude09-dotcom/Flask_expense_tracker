@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - Expense Tracker</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <nav>
+    <a href="{{ url_for('home') }}">Add</a>
+    <a href="{{ url_for('show_expenses') }}">Expenses</a>
+    <a href="{{ url_for('about') }}">About</a>
+  </nav>
+  <h1>About</h1>
+  <p>This app records daily expenses by category and shows the total spent. It is built with Python Flask.</p>
+</body>
+</html>
